@@ -2,6 +2,9 @@
 
 All documentation, code comments, and commit messages are in **English**.
 
+The Instagram scripts only support the English UI, on purpose: no configurable
+labels for other languages.
+
 ## Layout
 
 Each platform has its own folder (`instagram/`, ...), and each tool inside it is
